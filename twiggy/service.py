@@ -382,9 +382,10 @@ def preview_order(uid, max_total=None, ack_high_value=False, ack_over_budget=Fal
     err = _validate_cart(u, cv)
     if err: return {**err, "status": "blocked", "cart": cv}
     limit = int(max_total) if max_total else u["budget"] * cv["people"]
-    if cv["subtotal"] > limit and not ack_over_budget:
+    amount = cv["total"] if max_total else cv["subtotal"]
+    if amount > limit and not ack_over_budget:
         return {"ok": False, "status": "over_budget", "error": "over_budget", "cart": cv,
-                "message": f"Items total ₹{cv['subtotal']} which is above the ₹{limit} limit. Ask the user whether to go over; only then retry with ack_over_budget=true."}
+                "message": f"{'Total with fees' if max_total else 'Items total'} ₹{amount} which is above the ₹{limit} limit. Ask the user whether to go over; only then retry with ack_over_budget=true."}
     if cv["total"] > HIGH_VALUE and not ack_high_value:
         return {"ok": False, "status": "needs_high_value_confirmation", "error": "high_value", "cart": cv,
                 "message": f"Order total ₹{cv['total']} is above ₹{HIGH_VALUE}. Ask the user to explicitly re-confirm this amount; only then retry with ack_high_value=true."}

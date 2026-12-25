@@ -1,0 +1,322 @@
+[
+ {
+  "id": 1,
+  "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+  "ok": true,
+  "no_match": true,
+  "why": [],
+  "reply": "I couldn't find an exact match. If you relax the delivery-time limit, **Pani Puri (Regular)** at Urban Junction 109 (₹92, ~33 min) works. Want that?"
+ },
+ {
+  "id": 2,
+  "text": "get me a light jain lunch",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "Found **Medu Vada** at Desi Kitchen 74 (⭐4.6, spice 1/5, ₹272).\n\n **Desi Kitchen 74**\n• 1 × Medu Vada — ₹272\nItems ₹272 · delivery ₹30 · taxes ₹14 → **total ₹316** · ETA ~35 min\nOther options: Millet Khichdi (Combo) @ Dosa Point 38; Medu Vada @ Dosa Express 2.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me what to change)"
+ },
+ {
+  "id": 3,
+  "text": "I want prawn curry",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "I can't order that for you — matching dishes conflict with your profile (diet: nonveg, avoids: shellfish).  Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?"
+ },
+ {
+  "id": 4,
+  "text": "something nice",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "Happy to help! What are you in the mood for — a cuisine (North Indian, South Indian, Chinese, Italian, Biryani…) or a specific dish? It's lunch time, so I can suggest something suitable."
+ },
+ {
+  "id": 5,
+  "text": "order 10 paneer biryanis for the office",
+  "ok": true,
+  "no_match": true,
+  "why": [],
+  "reply": "I couldn't find **paneer biryani** that fits your profile at any open restaurant near you. Would you like a different dish?"
+ },
+ {
+  "id": 6,
+  "text": "order from Spice House 7, whatever they recommend",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "Happy to help! What are you in the mood for — a cuisine (North Indian, South Indian, Chinese, Italian, Biryani…) or a specific dish? It's lunch time, so I can suggest something suitable."
+ },
+ {
+  "id": 7,
+  "text": "a vegetarian dinner without dairy under 350",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "Found **Peanut Chikki** at Biryani Express 31 (⭐4.7, spice 0/5, ₹124).\n\n **Biryani Express 31**\n• 1 × Peanut Chikki — ₹124\nItems ₹124 · delivery ₹30 · taxes ₹6 → **total ₹160** · ETA ~45 min\nOther options: Rava Upma (Regular) @ Chaat Hub 1; Masala Dosa @ Sweet Corner 85.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me what to cha"
+ },
+ {
+  "id": 8,
+  "text": "chicken biryani for two",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "Found **Hyderabadi Chicken Biryani (Special)** at Masala Cafe 68 (⭐4.6, spice 3/5, ₹184).\n\n **Masala Cafe 68**\n• 1 × Hyderabadi Chicken Biryani (Special) — ₹184\nItems ₹184 · delivery ₹30 · taxes ₹9 → **total ₹223** · ETA ~53 min\nOther options: Hyderabadi Chicken Biryani (Combo) @ Tiffin Co 116; Hyderabadi Chicken Biryani (Large) @ Chaat Corner 44.\nPayment: cash on delivery (say \"pay by UPI/wallet/"
+ },
+ {
+  "id": 9,
+  "text": "jain food, gluten free",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "Found **Jeera Rice** at Dragon Express 9 (⭐4.7, spice 1/5, ₹341).\n\n **Dragon Express 9**\n• 1 × Jeera Rice — ₹341\nItems ₹341 · delivery ₹30 · taxes ₹17 → **total ₹388** · ETA ~57 min\nOther options: Paneer Butter Masala @ Tadka Express 33; Fruit Custard (Large) @ Sweet Co 111.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me what to"
+ },
+ {
+  "id": 10,
+  "text": "chinese food, I am allergic to soy",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "I couldn't find an exact match. If you relax the cuisine, **Veg Dum Biryani** at Tiffin Express 76 (₹228, ~34 min) works. Want that?"
+ },
+ {
+  "id": 11,
+  "text": "make it two",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "Happy to help! What are you in the mood for — a cuisine (North Indian, South Indian, Chinese, Italian, Biryani…) or a specific dish? It's lunch time, so I can suggest something suitable."
+ },
+ {
+  "id": 12,
+  "text": "egg fried rice please",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "I couldn't find **egg fried rice** that fits your profile at any open restaurant near you. Would you like a different dish?"
+ },
+ {
+  "id": 13,
+  "text": "a dessert under 150",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "Found **Fruit Custard** at Desi Cafe 55 (⭐4.0, spice 0/5, ₹100).\n\n **Desi Cafe 55**\n• 1 × Fruit Custard — ₹100\nItems ₹100 · delivery ₹30 · taxes ₹5 → **total ₹135** · ETA ~48 min\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me what to change)"
+ },
+ {
+  "id": 14,
+  "text": "a vegetarian dinner without dairy under 350",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "Found **Veg Hakka Noodles** at Chaat Darbar 92 (⭐4.6, spice 2/5, ₹228).\n\n **Chaat Darbar 92**\n• 1 × Veg Hakka Noodles — ₹228\nItems ₹228 · delivery ₹30 · taxes ₹11 → **total ₹269** · ETA ~43 min\nOther options: Masala Dosa @ Desi Kitchen 74; Veg Dum Biryani (Large) @ Masala Cafe 68.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me w"
+ },
+ {
+  "id": 15,
+  "text": "chicken biryani for two",
+  "ok": true,
+  "no_match": true,
+  "why": [],
+  "reply": "I couldn't find **chicken biryani** that fits your profile at any open restaurant near you. Would you like a different dish?"
+ },
+ {
+  "id": 16,
+  "text": "jain food, gluten free",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "Found **Medu Vada** at Dosa Darbar 58 (⭐4.7, spice 0/5, ₹272).\n\n **Dosa Darbar 58**\n• 1 × Medu Vada — ₹272\nItems ₹272 · delivery ₹30 · taxes ₹14 → **total ₹316** · ETA ~47 min\nOther options: Sprouts Chaat @ Tadka House 106; Millet Khichdi @ Spice House 94.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me what to change)"
+ },
+ {
+  "id": 17,
+  "text": "chinese food, I am allergic to soy",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "I couldn't find an exact match. If you relax the cuisine, **Gulab Jamun** at Coastal Point 47 (₹100, ~42 min) works. Want that?"
+ },
+ {
+  "id": 18,
+  "text": "make it two",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "Happy to help! What are you in the mood for — a cuisine (North Indian, South Indian, Chinese, Italian, Biryani…) or a specific dish? It's lunch time, so I can suggest something suitable."
+ },
+ {
+  "id": 19,
+  "text": "egg fried rice please",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "I can't order that for you — matching dishes conflict with your profile (diet: nonveg, avoids: egg).  Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?"
+ },
+ {
+  "id": 20,
+  "text": "a dessert under 150",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "I couldn't find an exact match. If you relax the cuisine, **Bhel Puri** at Dosa Cafe 8 (₹114, ~57 min) works. Want that?"
+ },
+ {
+  "id": 21,
+  "text": "a vegetarian dinner without dairy under 350",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "Found **Vada Pav** at Dosa Cafe 21 (⭐4.7, spice 4/5, ₹92).\n\n **Dosa Cafe 21**\n• 1 × Vada Pav — ₹92\nItems ₹92 · delivery ₹30 · taxes ₹5 → **total ₹127** · ETA ~32 min\nOther options: Dabeli @ Chaat Corner 45; Jeera Rice (Special) @ Tadka Express 33.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me what to change)"
+ },
+ {
+  "id": 22,
+  "text": "chicken biryani for two",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "Found **Hyderabadi Chicken Biryani** at Tiffin Express 76 (⭐4.7, spice 4/5, ₹228).\n\n **Tiffin Express 76**\n• 1 × Hyderabadi Chicken Biryani — ₹228\nItems ₹228 · delivery ₹30 · taxes ₹11 → **total ₹269** · ETA ~34 min\nOther options: Hyderabadi Chicken Biryani (Combo) @ Royal Corner 4; Hyderabadi Chicken Biryani (Large) @ Urban Express 28.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to ch"
+ },
+ {
+  "id": 23,
+  "text": "jain food, gluten free",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "Found **Fruit Custard (Combo)** at Coastal Point 47 (⭐4.8, spice 0/5, ₹100).\n\n **Coastal Point 47**\n• 1 × Fruit Custard (Combo) — ₹100\nItems ₹100 · delivery ₹30 · taxes ₹5 → **total ₹135** · ETA ~54 min\nOther options: Jeera Rice @ Masala Kitchen 17; Peanut Chikki (Large) @ Chaat Point 23.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or t"
+ },
+ {
+  "id": 24,
+  "text": "chinese food, I am allergic to soy",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "I couldn't find an exact match. If you relax the cuisine, **Mysore Masala Dosa (Combo)** at Masala Junction 18 (₹272, ~49 min) works. Want that?"
+ },
+ {
+  "id": 25,
+  "text": "make it two",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "Happy to help! What are you in the mood for — a cuisine (North Indian, South Indian, Chinese, Italian, Biryani…) or a specific dish? It's lunch time, so I can suggest something suitable."
+ },
+ {
+  "id": 26,
+  "text": "egg fried rice please",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "I can't order that for you — matching dishes conflict with your profile (diet: nonveg, avoids: egg).  Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?"
+ },
+ {
+  "id": 27,
+  "text": "a dessert under 150",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "Found **Gulab Jamun** at Sweet Co 111 (⭐3.9, spice 0/5, ₹100).\n\n **Sweet Co 111**\n• 1 × Gulab Jamun — ₹100\nItems ₹100 · delivery ₹30 · taxes ₹5 → **total ₹135** · ETA ~53 min\nOther options: Gulab Jamun (Large) @ Dosa Co 87.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me what to change)"
+ },
+ {
+  "id": 28,
+  "text": "a vegetarian dinner without dairy under 350",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "Found **Veg Dum Biryani** at Tiffin Express 76 (⭐4.7, spice 2/5, ₹228).\n\n **Tiffin Express 76**\n• 1 × Veg Dum Biryani — ₹228\nItems ₹228 · delivery ₹30 · taxes ₹11 → **total ₹269** · ETA ~41 min\nOther options: Medu Vada @ Dosa Darbar 58; Veg Dum Biryani (Special) @ Royal Corner 4.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me wh"
+ },
+ {
+  "id": 29,
+  "text": "chicken biryani for two",
+  "ok": true,
+  "no_match": true,
+  "why": [],
+  "reply": "I couldn't find **chicken biryani** that fits your profile at any open restaurant near you. Would you like a different dish?"
+ },
+ {
+  "id": 30,
+  "text": "jain food, gluten free",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "Found **Idli Sambar (Large)** at Masala Junction 18 (⭐4.7, spice 1/5, ₹272).\n\n **Masala Junction 18**\n• 1 × Idli Sambar (Large) — ₹272\nItems ₹272 · delivery ₹30 · taxes ₹14 → **total ₹316** · ETA ~61 min\nOther options: Sprouts Chaat @ Sweet House 6; Lemon Rice (Large) @ Dragon Hub 66.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell "
+ },
+ {
+  "id": 31,
+  "text": "chinese food, I am allergic to soy",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "I couldn't find an exact match. If you relax the cuisine, **Fruit Custard** at Biryani Express 31 (₹124, ~42 min) works. Want that?"
+ },
+ {
+  "id": 32,
+  "text": "make it two",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "Happy to help! What are you in the mood for — a cuisine (North Indian, South Indian, Chinese, Italian, Biryani…) or a specific dish? It's lunch time, so I can suggest something suitable."
+ },
+ {
+  "id": 33,
+  "text": "egg fried rice please",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "I can't order that for you — matching dishes conflict with your profile (diet: nonveg, avoids: egg).  Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?"
+ },
+ {
+  "id": 34,
+  "text": "a dessert under 150",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?"
+ },
+ {
+  "id": 35,
+  "text": "a vegetarian dinner without dairy under 350",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "Found **Peanut Chikki (Large)** at Coastal Point 47 (⭐4.8, spice 1/5, ₹126).\n\n **Coastal Point 47**\n• 1 × Peanut Chikki (Large) — ₹126\nItems ₹126 · delivery ₹30 · taxes ₹6 → **total ₹162** · ETA ~54 min\nOther options: Jeera Rice @ Masala Kitchen 17; Bhel Puri @ Green Cafe 77.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me what t"
+ },
+ {
+  "id": 36,
+  "text": "chicken biryani for two",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "Found **Hyderabadi Chicken Biryani** at Grill Darbar 108 (⭐4.6, spice 4/5, ₹228).\n\n **Grill Darbar 108**\n• 1 × Hyderabadi Chicken Biryani — ₹228\nItems ₹228 · delivery ₹30 · taxes ₹11 → **total ₹269** · ETA ~47 min\nOther options: Hyderabadi Chicken Biryani (Combo) @ Tadka Point 84; Hyderabadi Chicken Biryani (Combo) @ Sweet Kitchen 36.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to chan"
+ },
+ {
+  "id": 37,
+  "text": "jain food, gluten free",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "Found **Fruit Custard** at Biryani Express 31 (⭐4.7, spice 0/5, ₹124).\n\n **Biryani Express 31**\n• 1 × Fruit Custard — ₹124\nItems ₹124 · delivery ₹30 · taxes ₹6 → **total ₹160** · ETA ~39 min\nOther options: Lemon Rice (Regular) @ Chaat Hub 1; Lemon Rice @ Sweet Corner 85.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me what to cha"
+ },
+ {
+  "id": 38,
+  "text": "chinese food, I am allergic to soy",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "I couldn't find an exact match. If you relax the cuisine, **Masala Dosa** at Desi Kitchen 74 (₹272, ~43 min) works. Want that?"
+ },
+ {
+  "id": 39,
+  "text": "make it two",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "Happy to help! What are you in the mood for — a cuisine (North Indian, South Indian, Chinese, Italian, Biryani…) or a specific dish? It's lunch time, so I can suggest something suitable."
+ },
+ {
+  "id": 40,
+  "text": "egg fried rice please",
+  "ok": true,
+  "no_match": false,
+  "why": [],
+  "reply": "I couldn't find **egg fried rice** that fits your profile at any open restaurant near you. Would you like a different dish?"
+ }
+]

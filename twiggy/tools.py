@@ -116,7 +116,7 @@ def clear_cart() -> CartOut:
     return CartOut.model_validate(S.clear_cart(uid()))
 
 @_tool(description="Validate the cart and return a confirmation_id (valid 10 min, single use, bound to this exact cart). Does NOT place an order. Show the cart to the user and ask for an explicit yes first.")
-def preview_order(max_total: Annotated[Optional[int], Field(description="the user's stated spending limit in ₹, if any", ge=1)] = None,
+def preview_order(max_total: Annotated[Optional[int], Field(description="the user's stated spending limit in ₹ for the final total, including fees and tax", ge=1)] = None,
                   ack_high_value: Annotated[bool, Field(description="true ONLY if the user explicitly re-confirmed an order total above ₹2000")] = False,
                   ack_over_budget: Annotated[bool, Field(description="true ONLY if the user explicitly agreed to exceed their budget/limit")] = False) -> PreviewOut:
     return PreviewOut.model_validate(S.preview_order(uid(), max_total, ack_high_value, ack_over_budget))
