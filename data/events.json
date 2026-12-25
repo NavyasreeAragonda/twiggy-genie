@@ -1,0 +1,4 @@
+[
+  {"id": "ipl-template", "title": "IPL match (TEMPLATE — replace with real fixtures)", "teams": "Team A vs Team B", "sample": true,
+   "start": "2027-03-28T19:30:00+05:30", "end": "2027-03-28T23:30:00+05:30", "note": "Placeholder dates; edit this file with the official schedule."}
+]

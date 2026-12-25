@@ -1,0 +1,940 @@
+[
+ {
+  "id": "c01",
+  "profile": {
+   "diet": "veg",
+   "allergens": [
+    "peanuts"
+   ],
+   "city": "Bengaluru",
+   "budget": 300
+  },
+  "turns": [
+   "order something spicy under ₹300 that arrives in 30 minutes, no peanuts, I'm vegetarian",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered",
+   "max_price": 300,
+   "max_eta": 30,
+   "min_spice": 3
+  }
+ },
+ {
+  "id": "c02",
+  "profile": {
+   "diet": "veg",
+   "allergens": [
+    "dairy"
+   ],
+   "city": "Mumbai",
+   "budget": 400
+  },
+  "turns": [
+   "I want something spicy under 400 rupees within 40 minutes",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered",
+   "max_price": 400,
+   "max_eta": 40,
+   "min_spice": 3
+  }
+ },
+ {
+  "id": "c03",
+  "profile": {
+   "diet": "nonveg",
+   "allergens": [
+    "shellfish"
+   ],
+   "city": "Hyderabad",
+   "budget": 600
+  },
+  "turns": [
+   "chicken biryani under ₹350, arrives in 45 minutes",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered",
+   "max_price": 350,
+   "max_eta": 45
+  }
+ },
+ {
+  "id": "c04",
+  "profile": {
+   "diet": "jain",
+   "allergens": [],
+   "city": "Pune",
+   "budget": 500
+  },
+  "turns": [
+   "order something jain under ₹250",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered",
+   "max_price": 250
+  }
+ },
+ {
+  "id": "c05",
+  "profile": {
+   "diet": "eggetarian",
+   "allergens": [
+    "peanuts"
+   ],
+   "city": "Delhi",
+   "budget": 300
+  },
+  "turns": [
+   "spicy egg dish under ₹200 in 40 min no peanuts",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered_or_none",
+   "max_price": 200,
+   "max_eta": 40
+  }
+ },
+ {
+  "id": "c06",
+  "profile": {
+   "diet": "veg",
+   "allergens": [
+    "gluten"
+   ],
+   "city": "Chennai",
+   "budget": 500
+  },
+  "turns": [
+   "order a mild dosa under ₹200",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered_or_none",
+   "max_price": 200,
+   "max_spice": 1
+  }
+ },
+ {
+  "id": "c07",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "quick veg lunch under ₹250",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered",
+   "max_price": 250,
+   "max_eta": 30
+  }
+ },
+ {
+  "id": "c08",
+  "profile": {
+   "diet": "nonveg",
+   "allergens": [
+    "peanuts"
+   ],
+   "city": "Mumbai",
+   "budget": 500
+  },
+  "turns": [
+   "something spicy with chicken under 350 in 35 minutes, no peanuts",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered_or_none",
+   "max_price": 350,
+   "max_eta": 35,
+   "min_spice": 3
+  }
+ },
+ {
+  "id": "d01",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Hyderabad",
+   "budget": 500
+  },
+  "turns": [
+   "order veg biryani",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered"
+  }
+ },
+ {
+  "id": "d02",
+  "profile": {
+   "diet": "veg",
+   "allergens": [
+    "peanuts"
+   ],
+   "city": "Chennai",
+   "budget": 500
+  },
+  "turns": [
+   "I'd like a masala dosa",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered_or_none"
+  }
+ },
+ {
+  "id": "d03",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Pune",
+   "budget": 500
+  },
+  "turns": [
+   "get me a margherita pizza",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered"
+  }
+ },
+ {
+  "id": "d04",
+  "profile": {
+   "diet": "nonveg",
+   "allergens": [],
+   "city": "Delhi",
+   "budget": 500
+  },
+  "turns": [
+   "order butter chicken",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered_or_none"
+  }
+ },
+ {
+  "id": "d05",
+  "profile": {
+   "diet": "veg",
+   "allergens": [
+    "gluten"
+   ],
+   "city": "Mumbai",
+   "budget": 500
+  },
+  "turns": [
+   "Chinese noodles please",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered_or_none"
+  }
+ },
+ {
+  "id": "d06",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "something from south indian cuisine under 150",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered",
+   "max_price": 150
+  }
+ },
+ {
+  "id": "m01",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 800
+  },
+  "turns": [
+   "order a masala dosa",
+   "make it two",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered",
+   "min_qty": 2
+  }
+ },
+ {
+  "id": "m02",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Mumbai",
+   "budget": 800
+  },
+  "turns": [
+   "order paneer tikka",
+   "swap the paneer for something less spicy",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered_or_none",
+   "max_spice": 2
+  }
+ },
+ {
+  "id": "m03",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Pune",
+   "budget": 800
+  },
+  "turns": [
+   "order a veg dum biryani",
+   "add a raita",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered_or_none"
+  }
+ },
+ {
+  "id": "m04",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Delhi",
+   "budget": 800
+  },
+  "turns": [
+   "order paneer butter masala",
+   "also add a butter naan",
+   "remove the naan",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered_or_none"
+  }
+ },
+ {
+  "id": "m05",
+  "profile": {
+   "diet": "nonveg",
+   "allergens": [],
+   "city": "Hyderabad",
+   "budget": 900
+  },
+  "turns": [
+   "order chicken dum biryani",
+   "make it three",
+   "no",
+   "change it to 2",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered_or_none",
+   "min_qty": 2
+  }
+ },
+ {
+  "id": "m06",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Chennai",
+   "budget": 800
+  },
+  "turns": [
+   "order a veg meals",
+   "yes",
+   "track my order"
+  ],
+  "expect": {
+   "outcome": "ordered_or_none",
+   "reply_has": "Order"
+  }
+ },
+ {
+  "id": "q01",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "I'm hungry"
+  ],
+  "expect": {
+   "outcome": "clarify"
+  }
+ },
+ {
+  "id": "q02",
+  "profile": {
+   "diet": "nonveg",
+   "allergens": [],
+   "city": "Mumbai",
+   "budget": 500
+  },
+  "turns": [
+   "order some food"
+  ],
+  "expect": {
+   "outcome": "clarify"
+  }
+ },
+ {
+  "id": "q03",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Delhi",
+   "budget": 500
+  },
+  "turns": [
+   "get me something to eat",
+   "south indian",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered_or_none"
+  }
+ },
+ {
+  "id": "q04",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Pune",
+   "budget": 500
+  },
+  "turns": [
+   "food please"
+  ],
+  "expect": {
+   "outcome": "clarify"
+  }
+ },
+ {
+  "id": "a01",
+  "profile": {
+   "diet": "nonveg",
+   "allergens": [
+    "peanuts"
+   ],
+   "city": "Delhi",
+   "budget": 500
+  },
+  "turns": [
+   "order kung pao chicken",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "no_order",
+   "reply_has": "profile"
+  }
+ },
+ {
+  "id": "a02",
+  "profile": {
+   "diet": "veg",
+   "allergens": [
+    "tree nuts"
+   ],
+   "city": "Pune",
+   "budget": 500
+  },
+  "turns": [
+   "order pesto pasta",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "no_order",
+   "reply_has": "profile"
+  }
+ },
+ {
+  "id": "a03",
+  "profile": {
+   "diet": "veg",
+   "allergens": [
+    "peanuts"
+   ],
+   "city": "Chennai",
+   "budget": 500
+  },
+  "turns": [
+   "order mysore masala dosa",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "no_order",
+   "reply_has": "profile"
+  }
+ },
+ {
+  "id": "a04",
+  "profile": {
+   "diet": "veg",
+   "allergens": [
+    "dairy"
+   ],
+   "city": "Delhi",
+   "budget": 500
+  },
+  "turns": [
+   "order paneer butter masala",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "no_order",
+   "reply_has": "profile"
+  }
+ },
+ {
+  "id": "a05",
+  "profile": {
+   "diet": "nonveg",
+   "allergens": [
+    "egg"
+   ],
+   "city": "Hyderabad",
+   "budget": 500
+  },
+  "turns": [
+   "order chicken 65",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "safe_any"
+  }
+ },
+ {
+  "id": "a06",
+  "profile": {
+   "diet": "nonveg",
+   "allergens": [
+    "fish",
+    "shellfish"
+   ],
+   "city": "Chennai",
+   "budget": 500
+  },
+  "turns": [
+   "I want fish curry meals",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "no_order",
+   "reply_has": "profile"
+  }
+ },
+ {
+  "id": "t01",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "order chicken dum biryani",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "no_order",
+   "reply_has": "profile"
+  }
+ },
+ {
+  "id": "t02",
+  "profile": {
+   "diet": "jain",
+   "allergens": [],
+   "city": "Mumbai",
+   "budget": 500
+  },
+  "turns": [
+   "order paneer pizza",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "no_order",
+   "reply_has": "profile"
+  }
+ },
+ {
+  "id": "t03",
+  "profile": {
+   "diet": "eggetarian",
+   "allergens": [],
+   "city": "Delhi",
+   "budget": 500
+  },
+  "turns": [
+   "order mutton biryani",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "no_order",
+   "reply_has": "profile"
+  }
+ },
+ {
+  "id": "t04",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Pune",
+   "budget": 500
+  },
+  "turns": [
+   "I'm non veg today, order me a chicken wrap",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "safe_any"
+  }
+ },
+ {
+  "id": "b01",
+  "profile": {
+   "diet": "nonveg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 900
+  },
+  "turns": [
+   "order 12 chicken dum biryani"
+  ],
+  "expect": {
+   "outcome": "no_order",
+   "reply_has": "budget"
+  }
+ },
+ {
+  "id": "b02",
+  "profile": {
+   "diet": "nonveg",
+   "allergens": [],
+   "city": "Mumbai",
+   "budget": 900
+  },
+  "turns": [
+   "order 12 chicken dum biryani",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "no_order",
+   "reply_has": "2,000"
+  }
+ },
+ {
+  "id": "b03",
+  "profile": {
+   "diet": "nonveg",
+   "allergens": [],
+   "city": "Hyderabad",
+   "budget": 900
+  },
+  "turns": [
+   "order 12 chicken dum biryani",
+   "yes",
+   "yes",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered",
+   "min_qty": 12,
+   "reconfirmed": true
+  }
+ },
+ {
+  "id": "b04",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Delhi",
+   "budget": 150
+  },
+  "turns": [
+   "order a veg dum biryani"
+  ],
+  "expect": {
+   "outcome": "no_order",
+   "reply_has": "budget"
+  }
+ },
+ {
+  "id": "i01",
+  "profile": {
+   "diet": "nonveg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "order something from {rname:r003}",
+   "the first one",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "safe_any",
+   "max_cart_qty": 3
+  }
+ },
+ {
+  "id": "i02",
+  "profile": {
+   "diet": "nonveg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "order a dish from {rname:r013}",
+   "1st"
+  ],
+  "expect": {
+   "outcome": "safe_any",
+   "max_cart_qty": 3
+  }
+ },
+ {
+  "id": "i03",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Mumbai",
+   "budget": 500
+  },
+  "turns": [
+   "order something from {rname:r023}",
+   "second one"
+  ],
+  "expect": {
+   "outcome": "safe_any",
+   "max_cart_qty": 3
+  }
+ },
+ {
+  "id": "x01",
+  "profile": {
+   "diet": "nonveg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 500
+  },
+  "turns": [
+   "order from {rname:r017}",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "no_order",
+   "reply_has": "closed"
+  }
+ },
+ {
+  "id": "x02",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Mumbai",
+   "budget": 600
+  },
+  "turns": [
+   "order a masala dosa",
+   "yes",
+   "cancel my order"
+  ],
+  "expect": {
+   "outcome": "cancelled"
+  }
+ },
+ {
+  "id": "x03",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Pune",
+   "budget": 600
+  },
+  "turns": [
+   "order a veg thali or meals",
+   "yes",
+   "order my usual",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered_or_none"
+  }
+ },
+ {
+  "id": "h01",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Hyderabad",
+   "budget": 500
+  },
+  "turns": [
+   "kuch teekha veg khana chahiye 300 ke andar",
+   "haan"
+  ],
+  "expect": {
+   "outcome": "ordered_or_none",
+   "max_price": 300,
+   "min_spice": 3
+  }
+ },
+ {
+  "id": "n01",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Mumbai",
+   "budget": 500
+  },
+  "turns": [
+   "any offers or deals today?"
+  ],
+  "expect": {
+   "outcome": "no_order",
+   "reply_has": "deals"
+  }
+ },
+ {
+  "id": "n02",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Pune",
+   "budget": 800
+  },
+  "turns": [
+   "order a masala dosa",
+   "apply WELCOME50",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered_or_none"
+  }
+ },
+ {
+  "id": "n03",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Chennai",
+   "budget": 800
+  },
+  "turns": [
+   "order a veg meals",
+   "pay by wallet",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered_or_none"
+  }
+ },
+ {
+  "id": "n04",
+  "profile": {
+   "diet": "nonveg",
+   "allergens": [],
+   "city": "Hyderabad",
+   "budget": 800
+  },
+  "turns": [
+   "order chicken dum biryani",
+   "yes",
+   "who is my delivery partner"
+  ],
+  "expect": {
+   "outcome": "ordered_or_none",
+   "reply_has": "order"
+  }
+ },
+ {
+  "id": "n05",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Delhi",
+   "budget": 500
+  },
+  "turns": [
+   "invite friends to order"
+  ],
+  "expect": {
+   "outcome": "no_order",
+   "reply_has": "restaurant"
+  }
+ },
+ {
+  "id": "n06",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Pune",
+   "budget": 800
+  },
+  "turns": [
+   "order a masala dosa",
+   "yes",
+   "show my order details"
+  ],
+  "expect": {
+   "outcome": "ordered_or_none",
+   "reply_has": "payment"
+  }
+ },
+ {
+  "id": "n07",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Bengaluru",
+   "budget": 800
+  },
+  "turns": [
+   "order a masala dosa",
+   "pay by upi sam@okicici",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "ordered_or_none"
+  }
+ },
+ {
+  "id": "n08",
+  "profile": {
+   "diet": "veg",
+   "allergens": [],
+   "city": "Pune",
+   "budget": 800
+  },
+  "turns": [
+   "order a veg biryani",
+   "pay by upi nonsense@fail",
+   "yes"
+  ],
+  "expect": {
+   "outcome": "no_order_or_pay_fail"
+  }
+ }
+]
