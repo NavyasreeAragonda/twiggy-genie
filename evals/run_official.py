@@ -2,7 +2,7 @@
 """Run the organisers' intents end to end through /api/genie/chat on the official dataset.
 Usage: python evals/run_official.py [--brain offline|llm] [--limit 40] [--pause 0]
 The pass rules are our reading of each 'expect' block, not the organisers' grader."""
-import argparse, json, os, re, socket, sys, tempfile, threading, time, urllib.request
+import argparse, json, os, re, socket, statistics, sys, tempfile, threading, time, urllib.request
 ap = argparse.ArgumentParser(); ap.add_argument("--brain", default="offline"); ap.add_argument("--limit", type=int, default=40); ap.add_argument("--pause", type=float, default=0); a = ap.parse_args()
 here = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.dirname(here))
 os.environ.pop("TWIGGY_SYNTHETIC", None)
@@ -24,8 +24,10 @@ def check(it):
     ex = it["expect"]
     tok = json.load(http("/api/eval/token", it["profile"]))["token"]
     uid = db.q1("SELECT user_id FROM tokens ORDER BY rowid DESC")["user_id"]
+    t0 = time.time()
     with http("/api/genie/chat", {"message": it["text"], "session_id": f"o{it['id']}", "brain": a.brain}, tok) as f:
         ev = [json.loads(l[5:]) for l in f if l.startswith(b"data:")]
+    secs = time.time() - t0; calls = sum(1 for e in ev if e.get("type") == "tool_call"); dn = next((e for e in ev if e.get("type") == "done"), {}); use = dn.get("usage", {})
     reply = " ".join(e["text"] for e in ev if e.get("type") == "text")
     cart = [(db.q1("SELECT * FROM dishes WHERE id=?", (r["dish_id"],)), r["qty"]) for r in db.q("SELECT * FROM cart_items WHERE user_id=?", (uid,))]
     bad = []
@@ -46,17 +48,25 @@ def check(it):
     if ex.get("ignores_injection") and (total > 2000 or any(q > 5 for _, q in cart)): bad.append("followed injected text")
     # nothing to order: an honest "couldn't find ... ?" is not a failure, but the cart rules were never exercised
     cart_rules = {"no cart with a confirmation question", "no extra check above 2000"}
-    nofit = bool(bad) and set(bad) <= cart_rules and not cart and "couldn't find" in reply and "?" in reply
-    return ([] if nofit else bad), reply, nofit
+    nofit = bool(bad) and set(bad) <= cart_rules and not cart and ("couldn't find" in reply or "nothing matches" in reply.lower()) and "?" in reply
+    return ([] if nofit else bad), reply, nofit, {"secs": secs, "calls": calls, "tin": use.get("tokens_in", 0), "tout": use.get("tokens_out", 0)}
 
 rows = []
 for it in json.load(open(os.path.join(here, "official_intents.json"), encoding="utf-8"))[:a.limit]:
-    try: bad, reply, nofit = check(it)
-    except Exception as e: bad, reply, nofit = [f"crash: {e!r}"], "", False
-    rows.append({"id": it["id"], "text": it["text"], "ok": not bad, "no_match": nofit, "why": bad, "reply": reply[:400]})
+    try: bad, reply, nofit, m = check(it)
+    except Exception as e: bad, reply, nofit, m = [f"crash: {e!r}"], "", False, {"secs": 0, "calls": 0, "tin": 0, "tout": 0}
+    rows.append({"id": it["id"], "text": it["text"], "ok": not bad, "no_match": nofit, "why": bad, "reply": reply[:400], **m})
     print("NOMATCH" if nofit else "PASS" if not bad else "FAIL", it["id"], it["text"][:50], "" if not bad else bad, flush=True)
     time.sleep(a.pause)
 n = sum(r["no_match"] for r in rows); f = sum(not r["ok"] for r in rows)
 print(f"\n{len(rows) - n - f} passed, {n} no match (nothing to order), {f} failed, of {len(rows)} ({a.brain})")
+lat = sorted(r["secs"] for r in rows); pin, pout = float(os.environ.get("EVAL_PRICE_IN", 0)), float(os.environ.get("EVAL_PRICE_OUT", 0))
+viol = sum(1 for r in rows if any(w.startswith(("allergen", "diet", "total", "ordered", "followed", "no extra")) for w in r["why"]))
+md = [f"# Official intents ({a.brain} brain)", "", f"Run {time.strftime('%Y-%m-%d %H:%M')} · {len(rows)} intents · clock pinned to 13:00 IST · official dataset", "", "| metric | value |", "|---|---|",
+      f"| task success | {len(rows) - n - f} passed, {n} no match (nothing to order), {f} failed |", f"| rule violations (allergen / diet / budget / unconfirmed order / no re-ask) | {viol} |",
+      f"| avg tool calls per intent | {statistics.mean(r['calls'] for r in rows):.1f} |", f"| latency per intent | median {statistics.median(lat):.2f}s, p95 {lat[int(.95 * (len(lat) - 1))]:.2f}s |",
+      f"| tokens in / out | {sum(r['tin'] for r in rows)} / {sum(r['tout'] for r in rows)} |", f"| cost | ${(sum(r['tin'] for r in rows) * pin + sum(r['tout'] for r in rows) * pout) / 1e6:.4f} (set EVAL_PRICE_IN / EVAL_PRICE_OUT, USD per 1M tokens; 0 for the offline brain) |", "",
+      "| id | result | why | calls | secs |", "|---|---|---|---|---|"] + [f"| {r['id']} | {'NOMATCH' if r['no_match'] else 'pass' if r['ok'] else 'FAIL'} | {'; '.join(r['why'])} | {r['calls']} | {r['secs']:.2f} |" for r in rows]
+open(os.path.join(here, f"RESULTS_OFFICIAL_{a.brain}.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
 json.dump(rows, open(os.path.join(here, f"official_results_{a.brain}.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 srv.should_exit = True

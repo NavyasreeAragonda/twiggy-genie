@@ -29,7 +29,7 @@ def is_no(t):
 class Session:
     def __init__(self):
         self.history, self.turn = [], 0
-        self.awaiting = None          # None | confirm | high_value | over_budget | replace
+        self.awaiting = None          # None | confirm | high_value | over_budget | both | replace
         self.pending = {}             # confirmation_id/shown_turn/max_total/replace args
         self.last_dish = None; self.pay = None; self.suggest = []; self.acks = {}; self.asked_clarify = False; self.cons = {}; self.excl = set(); self.usage = {"tokens_in": 0, "tokens_out": 0}
 
@@ -193,8 +193,9 @@ class Offline:
         s, t, R = self.s, norm(text), self.R
         aw = s.awaiting
         if is_yes(text) and not aw: return await self.say("There's nothing waiting for confirmation yet. What would you like to order?")
-        if aw in ("confirm", "high_value", "over_budget"):
+        if aw in ("confirm", "high_value", "over_budget", "both"):
             if is_yes(text) and aw == "confirm": return await self.place()
+            if is_yes(text) and aw == "both": return await self.preview(ack_high_value=True, ack_over_budget=True)
             if is_yes(text) and aw in ("high_value", "over_budget"): return await self.preview(**{("ack_high_value" if aw == "high_value" else "ack_over_budget"): True})
             if is_no(text):
                 s.awaiting = None; s.pending = {}
@@ -365,6 +366,8 @@ class Offline:
         if r["status"] == "needs_high_value_confirmation":
             s.awaiting = "high_value"; return await self.say(fmt_cart(r["cart"]) + f"\n\n⚠️ This order is above ₹2,000 (total {money(r['cart']['total'])}). Do you really want an order this large? (yes/no)")
         if r["status"] == "over_budget":
+            if r["cart"]["total"] > 2000:
+                s.awaiting = "both"; return await self.say(fmt_cart(r["cart"]) + f"\n\n⚠️ Two checks: this order is above ₹2,000 (total {money(r['cart']['total'])}) AND the items ({money(r['cart']['subtotal'])}) are above your budget/limit. Do you really want an order this large and over budget? (yes/no — or ask me to swap for something cheaper)")
             s.awaiting = "over_budget"; return await self.say(fmt_cart(r["cart"]) + f"\n\n⚠️ Items come to {money(r['cart']['subtotal'])}, above your budget/limit. Go over budget anyway? (yes/no — or ask me to swap for something cheaper)")
         return await self.say(f"I can't place this: {r.get('message')}")
 

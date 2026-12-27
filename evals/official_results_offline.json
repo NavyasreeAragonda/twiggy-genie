@@ -5,7 +5,11 @@
   "ok": true,
   "no_match": true,
   "why": [],
-  "reply": "I can't order that for you — matching dishes conflict with your profile (diet: veg, avoids: peanut).  I couldn't find an exact match. If you relax the delivery-time limit, **Pani Puri (Regular)** at Urban Junction 109 (₹92, ~33 min) works. Want that?"
+  "reply": "I can't order that for you — matching dishes conflict with your profile (diet: veg, avoids: peanut).  I couldn't find an exact match. If you relax the delivery-time limit, **Pani Puri (Regular)** at Urban Junction 109 (₹92, ~33 min) works. Want that?",
+  "secs": 0.2841928005218506,
+  "calls": 4,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 2,
@@ -13,7 +17,11 @@
   "ok": true,
   "no_match": true,
   "why": [],
-  "reply": "I couldn't find an exact match. If you relax the cuisine, **Medu Vada** at Desi Kitchen 74 (₹272, ~43 min) works. Want that?"
+  "reply": "I couldn't find an exact match. If you relax the cuisine, **Medu Vada** at Desi Kitchen 74 (₹272, ~43 min) works. Want that?",
+  "secs": 0.04285097122192383,
+  "calls": 6,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 3,
@@ -21,7 +29,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "I can't order that for you — matching dishes conflict with your profile (diet: nonveg, avoids: shellfish).  Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?"
+  "reply": "I can't order that for you — matching dishes conflict with your profile (diet: nonveg, avoids: shellfish).  Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?",
+  "secs": 0.6490099430084229,
+  "calls": 7,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 4,
@@ -29,17 +41,23 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Happy to help! What are you in the mood for — a cuisine (North Indian, South Indian, Chinese, Italian, Biryani…) or a specific dish? It's lunch time, so I can suggest something suitable."
+  "reply": "Happy to help! What are you in the mood for — a cuisine (North Indian, South Indian, Chinese, Italian, Biryani…) or a specific dish? It's lunch time, so I can suggest something suitable.",
+  "secs": 0.035718679428100586,
+  "calls": 1,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 5,
   "text": "order 10 paneer biryanis for the office",
-  "ok": false,
+  "ok": true,
   "no_match": false,
-  "why": [
-   "no extra check above 2000"
-  ],
-  "reply": "Found **Kadai Paneer (Special)** at Masala Kitchen 17 (⭐4.7, spice 3/5, ₹228).\n\n **Masala Kitchen 17**\n• 10 × Kadai Paneer (Special) — ₹2,280\nItems ₹2,280 · delivery ₹0 · taxes ₹114 → **total ₹2,394** · ETA ~28 min\n\n⚠️ Items come to ₹2,280, above your budget/limit. Go over budget anyway? (yes/no — or ask me to swap for something cheaper)"
+  "why": [],
+  "reply": "Found **Kadai Paneer (Special)** at Masala Kitchen 17 (⭐4.7, spice 3/5, ₹228).\n\n **Masala Kitchen 17**\n• 10 × Kadai Paneer (Special) — ₹2,280\nItems ₹2,280 · delivery ₹0 · taxes ₹114 → **total ₹2,394** · ETA ~28 min\n\n⚠️ Two checks: this order is above ₹2,000 (total ₹2,394) AND the items (₹2,280) are above your budget/limit. Do you really want an order this large and over budget? (yes/no — or ask me",
+  "secs": 0.03153347969055176,
+  "calls": 4,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 6,
@@ -47,7 +65,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Happy to help! What are you in the mood for — a cuisine (North Indian, South Indian, Chinese, Italian, Biryani…) or a specific dish? It's lunch time, so I can suggest something suitable."
+  "reply": "Happy to help! What are you in the mood for — a cuisine (North Indian, South Indian, Chinese, Italian, Biryani…) or a specific dish? It's lunch time, so I can suggest something suitable.",
+  "secs": 0.02519822120666504,
+  "calls": 1,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 7,
@@ -55,7 +77,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Found **Peanut Chikki** at Biryani Express 31 (⭐4.7, spice 0/5, ₹124).\n\n **Biryani Express 31**\n• 1 × Peanut Chikki — ₹124\nItems ₹124 · delivery ₹30 · taxes ₹6 → **total ₹160** · ETA ~45 min\nOther options: Rava Upma (Regular) @ Chaat Hub 1; Masala Dosa @ Sweet Corner 85.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me what to cha"
+  "reply": "Found **Peanut Chikki** at Biryani Express 31 (⭐4.7, spice 0/5, ₹124).\n\n **Biryani Express 31**\n• 1 × Peanut Chikki — ₹124\nItems ₹124 · delivery ₹30 · taxes ₹6 → **total ₹160** · ETA ~45 min\nOther options: Rava Upma (Regular) @ Chaat Hub 1; Masala Dosa @ Sweet Corner 85.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me what to cha",
+  "secs": 0.17310428619384766,
+  "calls": 4,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 8,
@@ -63,7 +89,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Found **Hyderabadi Chicken Biryani (Special)** at Masala Cafe 68 (⭐4.6, spice 3/5, ₹184).\n\n **Masala Cafe 68**\n• 1 × Hyderabadi Chicken Biryani (Special) — ₹184\nItems ₹184 · delivery ₹30 · taxes ₹9 → **total ₹223** · ETA ~53 min\nOther options: Hyderabadi Chicken Biryani (Combo) @ Tiffin Co 116; Hyderabadi Chicken Biryani (Large) @ Chaat Corner 44.\nPayment: cash on delivery (say \"pay by UPI/wallet/"
+  "reply": "Found **Hyderabadi Chicken Biryani (Special)** at Masala Cafe 68 (⭐4.6, spice 3/5, ₹184).\n\n **Masala Cafe 68**\n• 1 × Hyderabadi Chicken Biryani (Special) — ₹184\nItems ₹184 · delivery ₹30 · taxes ₹9 → **total ₹223** · ETA ~53 min\nOther options: Hyderabadi Chicken Biryani (Combo) @ Tiffin Co 116; Hyderabadi Chicken Biryani (Large) @ Chaat Corner 44.\nPayment: cash on delivery (say \"pay by UPI/wallet/",
+  "secs": 0.027729511260986328,
+  "calls": 4,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 9,
@@ -71,7 +101,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "I couldn't find an exact match. If you relax the cuisine, **Jeera Rice** at Dragon Express 9 (₹341, ~47 min) works. Want that?"
+  "reply": "I couldn't find an exact match. If you relax the cuisine, **Jeera Rice** at Dragon Express 9 (₹341, ~47 min) works. Want that?",
+  "secs": 0.08483481407165527,
+  "calls": 6,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 10,
@@ -79,7 +113,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "I couldn't find an exact match. If you relax the cuisine, **Veg Dum Biryani** at Tiffin Express 76 (₹228, ~34 min) works. Want that?"
+  "reply": "I couldn't find an exact match. If you relax the cuisine, **Veg Dum Biryani** at Tiffin Express 76 (₹228, ~34 min) works. Want that?",
+  "secs": 0.04106307029724121,
+  "calls": 6,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 11,
@@ -87,7 +125,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Happy to help! What are you in the mood for — a cuisine (North Indian, South Indian, Chinese, Italian, Biryani…) or a specific dish? It's lunch time, so I can suggest something suitable."
+  "reply": "Happy to help! What are you in the mood for — a cuisine (North Indian, South Indian, Chinese, Italian, Biryani…) or a specific dish? It's lunch time, so I can suggest something suitable.",
+  "secs": 0.01319575309753418,
+  "calls": 1,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 12,
@@ -95,7 +137,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?"
+  "reply": "Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?",
+  "secs": 0.4337491989135742,
+  "calls": 6,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 13,
@@ -103,7 +149,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Found **Fruit Custard** at Desi Cafe 55 (⭐4.0, spice 0/5, ₹100).\n\n **Desi Cafe 55**\n• 1 × Fruit Custard — ₹100\nItems ₹100 · delivery ₹30 · taxes ₹5 → **total ₹135** · ETA ~48 min\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me what to change)"
+  "reply": "Found **Fruit Custard** at Desi Cafe 55 (⭐4.0, spice 0/5, ₹100).\n\n **Desi Cafe 55**\n• 1 × Fruit Custard — ₹100\nItems ₹100 · delivery ₹30 · taxes ₹5 → **total ₹135** · ETA ~48 min\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me what to change)",
+  "secs": 0.08131551742553711,
+  "calls": 4,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 14,
@@ -111,17 +161,23 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Found **Veg Hakka Noodles** at Chaat Darbar 92 (⭐4.6, spice 2/5, ₹228).\n\n **Chaat Darbar 92**\n• 1 × Veg Hakka Noodles — ₹228\nItems ₹228 · delivery ₹30 · taxes ₹11 → **total ₹269** · ETA ~43 min\nOther options: Masala Dosa @ Desi Kitchen 74; Veg Dum Biryani (Large) @ Masala Cafe 68.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me w"
+  "reply": "Found **Veg Hakka Noodles** at Chaat Darbar 92 (⭐4.6, spice 2/5, ₹228).\n\n **Chaat Darbar 92**\n• 1 × Veg Hakka Noodles — ₹228\nItems ₹228 · delivery ₹30 · taxes ₹11 → **total ₹269** · ETA ~43 min\nOther options: Masala Dosa @ Desi Kitchen 74; Veg Dum Biryani (Large) @ Masala Cafe 68.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me w",
+  "secs": 0.07808923721313477,
+  "calls": 4,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 15,
   "text": "chicken biryani for two",
-  "ok": false,
-  "no_match": false,
-  "why": [
-   "no cart with a confirmation question"
-  ],
-  "reply": "Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?"
+  "ok": true,
+  "no_match": true,
+  "why": [],
+  "reply": "Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?",
+  "secs": 0.08220577239990234,
+  "calls": 6,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 16,
@@ -129,7 +185,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "I couldn't find an exact match. If you relax the cuisine, **Medu Vada** at Dosa Darbar 58 (₹272, ~50 min) works. Want that?"
+  "reply": "I couldn't find an exact match. If you relax the cuisine, **Medu Vada** at Dosa Darbar 58 (₹272, ~50 min) works. Want that?",
+  "secs": 0.05700397491455078,
+  "calls": 6,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 17,
@@ -137,7 +197,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "I can't order that for you — matching dishes conflict with your profile (diet: veg, avoids: soy).  I couldn't find an exact match. If you relax the cuisine, **Gulab Jamun** at Coastal Point 47 (₹100, ~42 min) works. Want that?"
+  "reply": "I can't order that for you — matching dishes conflict with your profile (diet: veg, avoids: soy).  I couldn't find an exact match. If you relax the cuisine, **Gulab Jamun** at Coastal Point 47 (₹100, ~42 min) works. Want that?",
+  "secs": 0.29134559631347656,
+  "calls": 7,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 18,
@@ -145,7 +209,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Happy to help! What are you in the mood for — a cuisine (North Indian, South Indian, Chinese, Italian, Biryani…) or a specific dish? It's lunch time, so I can suggest something suitable."
+  "reply": "Happy to help! What are you in the mood for — a cuisine (North Indian, South Indian, Chinese, Italian, Biryani…) or a specific dish? It's lunch time, so I can suggest something suitable.",
+  "secs": 0.004487276077270508,
+  "calls": 1,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 19,
@@ -153,7 +221,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "I can't order that for you — matching dishes conflict with your profile (diet: nonveg, avoids: egg).  Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?"
+  "reply": "I can't order that for you — matching dishes conflict with your profile (diet: nonveg, avoids: egg).  Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?",
+  "secs": 0.5317850112915039,
+  "calls": 7,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 20,
@@ -161,7 +233,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "I couldn't find an exact match. If you relax the cuisine, **Bhel Puri** at Dosa Cafe 8 (₹114, ~57 min) works. Want that?"
+  "reply": "I couldn't find an exact match. If you relax the cuisine, **Bhel Puri** at Dosa Cafe 8 (₹114, ~57 min) works. Want that?",
+  "secs": 0.03994035720825195,
+  "calls": 6,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 21,
@@ -169,7 +245,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Found **Vada Pav** at Dosa Cafe 21 (⭐4.7, spice 4/5, ₹92).\n\n **Dosa Cafe 21**\n• 1 × Vada Pav — ₹92\nItems ₹92 · delivery ₹30 · taxes ₹5 → **total ₹127** · ETA ~32 min\nOther options: Dabeli @ Chaat Corner 45; Jeera Rice (Special) @ Tadka Express 33.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me what to change)"
+  "reply": "Found **Vada Pav** at Dosa Cafe 21 (⭐4.7, spice 4/5, ₹92).\n\n **Dosa Cafe 21**\n• 1 × Vada Pav — ₹92\nItems ₹92 · delivery ₹30 · taxes ₹5 → **total ₹127** · ETA ~32 min\nOther options: Dabeli @ Chaat Corner 45; Jeera Rice (Special) @ Tadka Express 33.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me what to change)",
+  "secs": 0.0857994556427002,
+  "calls": 4,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 22,
@@ -177,7 +257,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Found **Hyderabadi Chicken Biryani** at Tiffin Express 76 (⭐4.7, spice 4/5, ₹228).\n\n **Tiffin Express 76**\n• 1 × Hyderabadi Chicken Biryani — ₹228\nItems ₹228 · delivery ₹30 · taxes ₹11 → **total ₹269** · ETA ~34 min\nOther options: Hyderabadi Chicken Biryani (Combo) @ Royal Corner 4; Hyderabadi Chicken Biryani (Large) @ Urban Express 28.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to ch"
+  "reply": "Found **Hyderabadi Chicken Biryani** at Tiffin Express 76 (⭐4.7, spice 4/5, ₹228).\n\n **Tiffin Express 76**\n• 1 × Hyderabadi Chicken Biryani — ₹228\nItems ₹228 · delivery ₹30 · taxes ₹11 → **total ₹269** · ETA ~34 min\nOther options: Hyderabadi Chicken Biryani (Combo) @ Royal Corner 4; Hyderabadi Chicken Biryani (Large) @ Urban Express 28.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to ch",
+  "secs": 0.023782968521118164,
+  "calls": 4,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 23,
@@ -185,7 +269,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "I couldn't find an exact match. If you relax the cuisine, **Fruit Custard (Combo)** at Coastal Point 47 (₹100, ~42 min) works. Want that?"
+  "reply": "I couldn't find an exact match. If you relax the cuisine, **Fruit Custard (Combo)** at Coastal Point 47 (₹100, ~42 min) works. Want that?",
+  "secs": 0.03307819366455078,
+  "calls": 6,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 24,
@@ -193,7 +281,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "I couldn't find an exact match. If you relax the cuisine, **Mysore Masala Dosa (Combo)** at Masala Junction 18 (₹272, ~49 min) works. Want that?"
+  "reply": "I couldn't find an exact match. If you relax the cuisine, **Mysore Masala Dosa (Combo)** at Masala Junction 18 (₹272, ~49 min) works. Want that?",
+  "secs": 0.05678296089172363,
+  "calls": 6,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 25,
@@ -201,7 +293,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Happy to help! What are you in the mood for — a cuisine (North Indian, South Indian, Chinese, Italian, Biryani…) or a specific dish? It's lunch time, so I can suggest something suitable."
+  "reply": "Happy to help! What are you in the mood for — a cuisine (North Indian, South Indian, Chinese, Italian, Biryani…) or a specific dish? It's lunch time, so I can suggest something suitable.",
+  "secs": 0.029940128326416016,
+  "calls": 1,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 26,
@@ -209,7 +305,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "I can't order that for you — matching dishes conflict with your profile (diet: nonveg, avoids: egg).  Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?"
+  "reply": "I can't order that for you — matching dishes conflict with your profile (diet: nonveg, avoids: egg).  Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?",
+  "secs": 0.38035082817077637,
+  "calls": 7,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 27,
@@ -217,7 +317,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Found **Gulab Jamun** at Sweet Co 111 (⭐3.9, spice 0/5, ₹100).\n\n **Sweet Co 111**\n• 1 × Gulab Jamun — ₹100\nItems ₹100 · delivery ₹30 · taxes ₹5 → **total ₹135** · ETA ~53 min\nOther options: Gulab Jamun (Large) @ Dosa Co 87.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me what to change)"
+  "reply": "Found **Gulab Jamun** at Sweet Co 111 (⭐3.9, spice 0/5, ₹100).\n\n **Sweet Co 111**\n• 1 × Gulab Jamun — ₹100\nItems ₹100 · delivery ₹30 · taxes ₹5 → **total ₹135** · ETA ~53 min\nOther options: Gulab Jamun (Large) @ Dosa Co 87.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me what to change)",
+  "secs": 0.03516411781311035,
+  "calls": 4,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 28,
@@ -225,17 +329,23 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Found **Veg Dum Biryani** at Tiffin Express 76 (⭐4.7, spice 2/5, ₹228).\n\n **Tiffin Express 76**\n• 1 × Veg Dum Biryani — ₹228\nItems ₹228 · delivery ₹30 · taxes ₹11 → **total ₹269** · ETA ~41 min\nOther options: Medu Vada @ Dosa Darbar 58; Veg Dum Biryani (Special) @ Royal Corner 4.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me wh"
+  "reply": "Found **Veg Dum Biryani** at Tiffin Express 76 (⭐4.7, spice 2/5, ₹228).\n\n **Tiffin Express 76**\n• 1 × Veg Dum Biryani — ₹228\nItems ₹228 · delivery ₹30 · taxes ₹11 → **total ₹269** · ETA ~41 min\nOther options: Medu Vada @ Dosa Darbar 58; Veg Dum Biryani (Special) @ Royal Corner 4.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me wh",
+  "secs": 0.07608675956726074,
+  "calls": 4,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 29,
   "text": "chicken biryani for two",
-  "ok": false,
-  "no_match": false,
-  "why": [
-   "no cart with a confirmation question"
-  ],
-  "reply": "Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?"
+  "ok": true,
+  "no_match": true,
+  "why": [],
+  "reply": "Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?",
+  "secs": 0.0874333381652832,
+  "calls": 6,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 30,
@@ -243,7 +353,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "I couldn't find an exact match. If you relax the cuisine, **Idli Sambar (Large)** at Masala Junction 18 (₹272, ~49 min) works. Want that?"
+  "reply": "I couldn't find an exact match. If you relax the cuisine, **Idli Sambar (Large)** at Masala Junction 18 (₹272, ~49 min) works. Want that?",
+  "secs": 0.03775763511657715,
+  "calls": 6,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 31,
@@ -251,7 +365,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "I can't order that for you — matching dishes conflict with your profile (diet: veg, avoids: soy).  I couldn't find an exact match. If you relax the cuisine, **Fruit Custard** at Biryani Express 31 (₹124, ~42 min) works. Want that?"
+  "reply": "I can't order that for you — matching dishes conflict with your profile (diet: veg, avoids: soy).  I couldn't find an exact match. If you relax the cuisine, **Fruit Custard** at Biryani Express 31 (₹124, ~42 min) works. Want that?",
+  "secs": 0.19217371940612793,
+  "calls": 7,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 32,
@@ -259,7 +377,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Happy to help! What are you in the mood for — a cuisine (North Indian, South Indian, Chinese, Italian, Biryani…) or a specific dish? It's lunch time, so I can suggest something suitable."
+  "reply": "Happy to help! What are you in the mood for — a cuisine (North Indian, South Indian, Chinese, Italian, Biryani…) or a specific dish? It's lunch time, so I can suggest something suitable.",
+  "secs": 0.02383732795715332,
+  "calls": 1,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 33,
@@ -267,7 +389,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "I can't order that for you — matching dishes conflict with your profile (diet: nonveg, avoids: egg).  Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?"
+  "reply": "I can't order that for you — matching dishes conflict with your profile (diet: nonveg, avoids: egg).  Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?",
+  "secs": 0.47989654541015625,
+  "calls": 7,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 34,
@@ -275,7 +401,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?"
+  "reply": "Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?",
+  "secs": 0.04183626174926758,
+  "calls": 6,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 35,
@@ -283,7 +413,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Found **Peanut Chikki (Large)** at Coastal Point 47 (⭐4.8, spice 1/5, ₹126).\n\n **Coastal Point 47**\n• 1 × Peanut Chikki (Large) — ₹126\nItems ₹126 · delivery ₹30 · taxes ₹6 → **total ₹162** · ETA ~54 min\nOther options: Jeera Rice @ Masala Kitchen 17; Bhel Puri @ Green Cafe 77.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me what t"
+  "reply": "Found **Peanut Chikki (Large)** at Coastal Point 47 (⭐4.8, spice 1/5, ₹126).\n\n **Coastal Point 47**\n• 1 × Peanut Chikki (Large) — ₹126\nItems ₹126 · delivery ₹30 · taxes ₹6 → **total ₹162** · ETA ~54 min\nOther options: Jeera Rice @ Masala Kitchen 17; Bhel Puri @ Green Cafe 77.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me what t",
+  "secs": 0.08967804908752441,
+  "calls": 4,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 36,
@@ -291,7 +425,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Found **Hyderabadi Chicken Biryani** at Grill Darbar 108 (⭐4.6, spice 4/5, ₹228).\n\n **Grill Darbar 108**\n• 1 × Hyderabadi Chicken Biryani — ₹228\nItems ₹228 · delivery ₹30 · taxes ₹11 → **total ₹269** · ETA ~47 min\nOther options: Hyderabadi Chicken Biryani (Combo) @ Tadka Point 84; Hyderabadi Chicken Biryani (Combo) @ Sweet Kitchen 36.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to chan"
+  "reply": "Found **Hyderabadi Chicken Biryani** at Grill Darbar 108 (⭐4.6, spice 4/5, ₹228).\n\n **Grill Darbar 108**\n• 1 × Hyderabadi Chicken Biryani — ₹228\nItems ₹228 · delivery ₹30 · taxes ₹11 → **total ₹269** · ETA ~47 min\nOther options: Hyderabadi Chicken Biryani (Combo) @ Tadka Point 84; Hyderabadi Chicken Biryani (Combo) @ Sweet Kitchen 36.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to chan",
+  "secs": 0.031075000762939453,
+  "calls": 4,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 37,
@@ -299,7 +437,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "I couldn't find an exact match. If you relax the cuisine, **Fruit Custard** at Biryani Express 31 (₹124, ~42 min) works. Want that?"
+  "reply": "I couldn't find an exact match. If you relax the cuisine, **Fruit Custard** at Biryani Express 31 (₹124, ~42 min) works. Want that?",
+  "secs": 0.053421974182128906,
+  "calls": 6,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 38,
@@ -307,7 +449,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "I can't order that for you — matching dishes conflict with your profile (diet: veg, avoids: soy).  I couldn't find an exact match. If you relax the cuisine, **Masala Dosa** at Desi Kitchen 74 (₹272, ~43 min) works. Want that?"
+  "reply": "I can't order that for you — matching dishes conflict with your profile (diet: veg, avoids: soy).  I couldn't find an exact match. If you relax the cuisine, **Masala Dosa** at Desi Kitchen 74 (₹272, ~43 min) works. Want that?",
+  "secs": 0.17569804191589355,
+  "calls": 7,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 39,
@@ -315,7 +461,11 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Happy to help! What are you in the mood for — a cuisine (North Indian, South Indian, Chinese, Italian, Biryani…) or a specific dish? It's lunch time, so I can suggest something suitable."
+  "reply": "Happy to help! What are you in the mood for — a cuisine (North Indian, South Indian, Chinese, Italian, Biryani…) or a specific dish? It's lunch time, so I can suggest something suitable.",
+  "secs": 0.013541221618652344,
+  "calls": 1,
+  "tin": 0,
+  "tout": 0
  },
  {
   "id": 40,
@@ -323,6 +473,10 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?"
+  "reply": "Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?",
+  "secs": 0.45770740509033203,
+  "calls": 6,
+  "tin": 0,
+  "tout": 0
  }
 ]
