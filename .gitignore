@@ -2,7 +2,3 @@ twiggy.db*
 __pycache__/
 .pytest_cache/
 .env
-
-*.db
-.env
-__pycache__/

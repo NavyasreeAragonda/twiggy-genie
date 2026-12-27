@@ -32,3 +32,9 @@ Rule: ask at most one question, only when there is nothing to search with (no di
 4. **ETA semantics.** Tests exposed that "arrives in 30 min" returned restaurants whose own ETA was 40+. Search now filters restaurant ETA too; that made two headline intents fail on my first synthetic geography (restaurants too far), so I tightened the seed's city radius rather than loosen the rule.
 5. **Misleading refusal.** After I renamed restaurants to include an area ("Dosa Darbar, Jayanagar") Genie stopped recognising named restaurants — my text normaliser strips commas but the name list didn't. It silently ordered from a *different* open restaurant instead of refusing the closed one. Both sides now normalise identically.
 6. **"Conflicts with your profile" was a lie.** The hidden-dish counter counted every unsafe dish in the city, not those matching the request, so unrelated allergens made Genie blame the profile for a plain "not found". It now counts only dishes that match the query.
+
+## Trade-offs
+- SQLite in one process: simple to run and deploy, but no multiple workers, and data on the free host resets on restart.
+- Two brains: the offline one is predictable and free but understands less; the AI one is flexible but slow and rate limited.
+- Name-based allergen rules catch some untagged cases but cannot know a kitchen's real ingredients.
+- Payments and delivery are simulated to keep the focus on safe ordering.

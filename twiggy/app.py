@@ -160,6 +160,10 @@ ROUTES = [
 
 def create_app():
     seed.seed()
+    for email, prof in (("demo@twiggy.app", {"diet": "veg", "allergens": ["peanut"], "city": "Pune", "budget": 500}),
+                        ("nonveg@twiggy.app", {"diet": "nonveg", "allergens": [], "city": "Bengaluru", "budget": 3000})):
+        try: S.signup(email, "twiggy1234", prof)   # public demo logins listed in the README
+        except Exception: pass                     # already there
     mcp = tools.build()
     inner = mcp.streamable_http_app(stateless_http=True, json_response=True, transport_security=TransportSecuritySettings(enable_dns_rebinding_protection=False))
     inner.router.routes.extend(ROUTES)
