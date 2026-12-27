@@ -68,7 +68,7 @@ async def me(r, uid, b):
 async def restaurants(r, uid, b):
     g = lambda n, c=str: qp(r, n, c)
     return res(S.search_restaurants(uid, g("q"), g("cuisine"), g("dish"), qp(r, "veg", bool, False), g("min_spice", int), g("max_spice", int), g("max_price", int), g("min_rating", float),
-                                    g("max_eta", int), qp(r, "open_only", bool, True), g("city"), qp(r, "limit", int, 8)))
+                                    g("max_eta", int), qp(r, "open_only", bool, True), g("city"), qp(r, "limit", int, 8), nonveg_only=qp(r, "nonveg", bool, False)))
 @authed
 async def menu(r, uid, b):
     return res(S.get_menu(uid, r.path_params["rid"], qp(r, "veg", bool, False), qp(r, "max_price", int), qp(r, "max_spice", int), qp(r, "include_blocked", bool, False)))

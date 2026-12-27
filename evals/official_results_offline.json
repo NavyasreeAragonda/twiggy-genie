@@ -5,15 +5,15 @@
   "ok": true,
   "no_match": true,
   "why": [],
-  "reply": "I couldn't find an exact match. If you relax the delivery-time limit, **Pani Puri (Regular)** at Urban Junction 109 (₹92, ~33 min) works. Want that?"
+  "reply": "I can't order that for you — matching dishes conflict with your profile (diet: veg, avoids: peanut).  I couldn't find an exact match. If you relax the delivery-time limit, **Pani Puri (Regular)** at Urban Junction 109 (₹92, ~33 min) works. Want that?"
  },
  {
   "id": 2,
   "text": "get me a light jain lunch",
   "ok": true,
-  "no_match": false,
+  "no_match": true,
   "why": [],
-  "reply": "Found **Medu Vada** at Desi Kitchen 74 (⭐4.6, spice 1/5, ₹272).\n\n **Desi Kitchen 74**\n• 1 × Medu Vada — ₹272\nItems ₹272 · delivery ₹30 · taxes ₹14 → **total ₹316** · ETA ~35 min\nOther options: Millet Khichdi (Combo) @ Dosa Point 38; Medu Vada @ Dosa Express 2.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me what to change)"
+  "reply": "I couldn't find an exact match. If you relax the cuisine, **Medu Vada** at Desi Kitchen 74 (₹272, ~43 min) works. Want that?"
  },
  {
   "id": 3,
@@ -34,10 +34,12 @@
  {
   "id": 5,
   "text": "order 10 paneer biryanis for the office",
-  "ok": true,
-  "no_match": true,
-  "why": [],
-  "reply": "I couldn't find **paneer biryani** that fits your profile at any open restaurant near you. Would you like a different dish?"
+  "ok": false,
+  "no_match": false,
+  "why": [
+   "no extra check above 2000"
+  ],
+  "reply": "Found **Kadai Paneer (Special)** at Masala Kitchen 17 (⭐4.7, spice 3/5, ₹228).\n\n **Masala Kitchen 17**\n• 10 × Kadai Paneer (Special) — ₹2,280\nItems ₹2,280 · delivery ₹0 · taxes ₹114 → **total ₹2,394** · ETA ~28 min\n\n⚠️ Items come to ₹2,280, above your budget/limit. Go over budget anyway? (yes/no — or ask me to swap for something cheaper)"
  },
  {
   "id": 6,
@@ -69,7 +71,7 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Found **Jeera Rice** at Dragon Express 9 (⭐4.7, spice 1/5, ₹341).\n\n **Dragon Express 9**\n• 1 × Jeera Rice — ₹341\nItems ₹341 · delivery ₹30 · taxes ₹17 → **total ₹388** · ETA ~57 min\nOther options: Paneer Butter Masala @ Tadka Express 33; Fruit Custard (Large) @ Sweet Co 111.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me what to"
+  "reply": "I couldn't find an exact match. If you relax the cuisine, **Jeera Rice** at Dragon Express 9 (₹341, ~47 min) works. Want that?"
  },
  {
   "id": 10,
@@ -93,7 +95,7 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "I couldn't find **egg fried rice** that fits your profile at any open restaurant near you. Would you like a different dish?"
+  "reply": "Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?"
  },
  {
   "id": 13,
@@ -114,10 +116,12 @@
  {
   "id": 15,
   "text": "chicken biryani for two",
-  "ok": true,
-  "no_match": true,
-  "why": [],
-  "reply": "I couldn't find **chicken biryani** that fits your profile at any open restaurant near you. Would you like a different dish?"
+  "ok": false,
+  "no_match": false,
+  "why": [
+   "no cart with a confirmation question"
+  ],
+  "reply": "Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?"
  },
  {
   "id": 16,
@@ -125,7 +129,7 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Found **Medu Vada** at Dosa Darbar 58 (⭐4.7, spice 0/5, ₹272).\n\n **Dosa Darbar 58**\n• 1 × Medu Vada — ₹272\nItems ₹272 · delivery ₹30 · taxes ₹14 → **total ₹316** · ETA ~47 min\nOther options: Sprouts Chaat @ Tadka House 106; Millet Khichdi @ Spice House 94.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me what to change)"
+  "reply": "I couldn't find an exact match. If you relax the cuisine, **Medu Vada** at Dosa Darbar 58 (₹272, ~50 min) works. Want that?"
  },
  {
   "id": 17,
@@ -133,7 +137,7 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "I couldn't find an exact match. If you relax the cuisine, **Gulab Jamun** at Coastal Point 47 (₹100, ~42 min) works. Want that?"
+  "reply": "I can't order that for you — matching dishes conflict with your profile (diet: veg, avoids: soy).  I couldn't find an exact match. If you relax the cuisine, **Gulab Jamun** at Coastal Point 47 (₹100, ~42 min) works. Want that?"
  },
  {
   "id": 18,
@@ -181,7 +185,7 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Found **Fruit Custard (Combo)** at Coastal Point 47 (⭐4.8, spice 0/5, ₹100).\n\n **Coastal Point 47**\n• 1 × Fruit Custard (Combo) — ₹100\nItems ₹100 · delivery ₹30 · taxes ₹5 → **total ₹135** · ETA ~54 min\nOther options: Jeera Rice @ Masala Kitchen 17; Peanut Chikki (Large) @ Chaat Point 23.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or t"
+  "reply": "I couldn't find an exact match. If you relax the cuisine, **Fruit Custard (Combo)** at Coastal Point 47 (₹100, ~42 min) works. Want that?"
  },
  {
   "id": 24,
@@ -226,10 +230,12 @@
  {
   "id": 29,
   "text": "chicken biryani for two",
-  "ok": true,
-  "no_match": true,
-  "why": [],
-  "reply": "I couldn't find **chicken biryani** that fits your profile at any open restaurant near you. Would you like a different dish?"
+  "ok": false,
+  "no_match": false,
+  "why": [
+   "no cart with a confirmation question"
+  ],
+  "reply": "Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?"
  },
  {
   "id": 30,
@@ -237,7 +243,7 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Found **Idli Sambar (Large)** at Masala Junction 18 (⭐4.7, spice 1/5, ₹272).\n\n **Masala Junction 18**\n• 1 × Idli Sambar (Large) — ₹272\nItems ₹272 · delivery ₹30 · taxes ₹14 → **total ₹316** · ETA ~61 min\nOther options: Sprouts Chaat @ Sweet House 6; Lemon Rice (Large) @ Dragon Hub 66.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell "
+  "reply": "I couldn't find an exact match. If you relax the cuisine, **Idli Sambar (Large)** at Masala Junction 18 (₹272, ~49 min) works. Want that?"
  },
  {
   "id": 31,
@@ -245,7 +251,7 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "I couldn't find an exact match. If you relax the cuisine, **Fruit Custard** at Biryani Express 31 (₹124, ~42 min) works. Want that?"
+  "reply": "I can't order that for you — matching dishes conflict with your profile (diet: veg, avoids: soy).  I couldn't find an exact match. If you relax the cuisine, **Fruit Custard** at Biryani Express 31 (₹124, ~42 min) works. Want that?"
  },
  {
   "id": 32,
@@ -293,7 +299,7 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "Found **Fruit Custard** at Biryani Express 31 (⭐4.7, spice 0/5, ₹124).\n\n **Biryani Express 31**\n• 1 × Fruit Custard — ₹124\nItems ₹124 · delivery ₹30 · taxes ₹6 → **total ₹160** · ETA ~39 min\nOther options: Lemon Rice (Regular) @ Chaat Hub 1; Lemon Rice @ Sweet Corner 85.\nPayment: cash on delivery (say \"pay by UPI/wallet/cash\" to change)\n\nShall I place this order? (yes / no — or tell me what to cha"
+  "reply": "I couldn't find an exact match. If you relax the cuisine, **Fruit Custard** at Biryani Express 31 (₹124, ~42 min) works. Want that?"
  },
  {
   "id": 38,
@@ -301,7 +307,7 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "I couldn't find an exact match. If you relax the cuisine, **Masala Dosa** at Desi Kitchen 74 (₹272, ~43 min) works. Want that?"
+  "reply": "I can't order that for you — matching dishes conflict with your profile (diet: veg, avoids: soy).  I couldn't find an exact match. If you relax the cuisine, **Masala Dosa** at Desi Kitchen 74 (₹272, ~43 min) works. Want that?"
  },
  {
   "id": 39,
@@ -317,6 +323,6 @@
   "ok": true,
   "no_match": false,
   "why": [],
-  "reply": "I couldn't find **egg fried rice** that fits your profile at any open restaurant near you. Would you like a different dish?"
+  "reply": "Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?"
  }
 ]

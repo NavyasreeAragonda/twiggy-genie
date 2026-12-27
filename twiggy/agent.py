@@ -129,7 +129,7 @@ def vocab():
         _VOCAB = {w for w, n in cnt.items() if n >= 3 and len(w) >= 3 and w not in GENERIC and w not in STOP}
     return _VOCAB
 CUISINES = {"north indian": "North Indian", "punjabi": "North Indian", "south indian": "South Indian", "chinese": "Chinese", "italian": "Italian", "fast food": "Fast Food",
-            "street food": "Street Food", "dessert": "Desserts"}
+            "street food": "Street Food", "jain": "Jain", "dessert": "Desserts"}
 
 def qty_of(t):
     m = re.search(r"\b(\d{1,2}|one|two|three|four|five|six|seven|eight|nine|ten|couple|twice)\b(?=\s*(?:x\b|plates?|portions?|orders?|servings?|pieces?|pcs|of\b|people|persons|pax))", t)
@@ -154,7 +154,6 @@ def parse(t):
     elif re.search(r"\b(spicy|teekha|chatpata|hot|mirchi)\b", t): c["min_spice"] = 3
     if re.search(r"\b(non[- ]?veg|nonveg|chicken|mutton|fish|prawn)\b", t): c["nonveg"] = True
     elif re.search(r"\b(veg|vegetarian|pure veg|shakahari)\b", t): c["veg_only"] = True
-    if re.search(r"\bjain\b", t): c["veg_only"] = True
     ex = set()
     for m in re.finditer(r"(?:no|without|allergic to|allergy to|avoid|free of|zero)\s+((?:\w+\s?){1,3})", t):
         for w in ALLERGEN_WORDS:
@@ -163,11 +162,10 @@ def parse(t):
         w = m.group(1) or m.group(2)
         if w in ALLERGEN_WORDS: ex |= canon_allergens([w])
     c["excl"] = ex
-    said = re.sub(r"\b(?:no|without|allergic to|allergy to|avoid|free of|zero)\s+\w+|\b\w+[- ]free\b|\b\w+ allerg\w*", " ", t)
     for k, v in CUISINES.items():
         if k in t: c["cuisine"] = v; break
     skip = set(re.findall(r"[a-z]+", " ".join(CUISINES)))  # cuisine words aren't dish words
-    c["dish"] = [w for w in (x[:-1] if x.endswith("s") and x[:-1] in vocab() else x for x in re.findall(r"[a-z]+", said)) if w in vocab() and w not in skip and w not in ("veg", "vegetarian", "chicken_")]
+    c["dish"] = [w for w in re.findall(r"[a-z]+", t) if w in vocab() and w not in skip and w not in ("veg", "vegetarian", "chicken_")]
     if c.get("nonveg") and "chicken" in t and "chicken" not in c["dish"]: c["dish"].append("chicken")
     c["qty"] = qty_of(t); c["rest"] = find_rest(t)
     return c
@@ -270,7 +268,7 @@ class Offline:
         args = {"limit": 8}
         if "dish" not in relax and c["dish"]: args["dish_query"] = " ".join(c["dish"])
         if c.get("cuisine") and "cuisine" not in relax: args["cuisine"] = c["cuisine"]
-        if c.get("max_price") and "price" not in relax: args["max_price"] = max(1, next((p for p in range(c["max_price"], 0, -1) if S._bill(p, 0, False)[2] <= c["max_price"]), 1) // max(qty, 1))
+        if c.get("max_price") and "price" not in relax: args["max_price"] = max(1, c["max_price"] // max(qty, 1))
         if c.get("max_eta") and "eta" not in relax: args["max_eta_minutes"] = c["max_eta"]
         for k in ("min_spice", "max_spice"):
             if c.get(k) is not None and "spice" not in relax: args[k] = c[k]
@@ -284,7 +282,7 @@ class Offline:
                 if not d.get("safe_for_you", True): continue
                 if c.get("meal") and not c["dish"] and re.search(r"\b(tea|coffee|chai|juice|shake|lassi|soda|water|drinks?|beverages?|dessert|ice ?cream|raita|papad|salad|soups?|sides?|dips?|sauce|breads?|roti|naan)\b", (d["name"] + " " + d.get("category", "")).lower()): continue
                 if c["excl"] & (canon_allergens(d["allergens"]) | text_allergens(d["name"] + " " + d["description"])): continue   # request-level allergen exclusion, in code
-                if c.get("max_price") and "price" not in relax and S._bill(d["price"] * qty, 0, False)[2] > c["max_price"]: continue
+                if c.get("max_price") and "price" not in relax and round(d["price"] * qty * 1.05) + 30 > c["max_price"]: continue   # include taxes and delivery
                 cands.append((rest, d))
         exact = [x for x in cands if c["dish"] and all(w in x[1]["name"].lower() for w in c["dish"])]
         cands = exact or cands
@@ -304,7 +302,7 @@ class Offline:
         c["meal"] = bool(re.search(r"\b(breakfast|lunch|dinner|meal)\b", text.lower()))
         cands = await self.search(c, qty); hidden0 = self.hidden
         if not cands:
-            if hidden0 and c["dish"]:
+            if hidden0:
                 prof = await R.call("search_restaurants", {"limit": 1}); ap = prof.get("applied_profile", {})
                 await self.say(f"I can't order that for you — matching dishes conflict with your profile (diet: {ap.get('diet')}, avoids: {', '.join(ap.get('allergens') or []) or 'nothing'}). ")
             for rel, label in (("eta", "the delivery-time limit"), ("price", "the price limit"), ("spice", "the spice preference"), ("cuisine", "the cuisine")):
@@ -312,7 +310,6 @@ class Offline:
                 if alt:
                     rest, d = alt[0]
                     return await self.say(f"I couldn't find an exact match. If you relax {label}, **{d['name']}** at {rest['name']} ({money(d['price'])}, ~{rest['eta_minutes']} min) works. Want that?")
-            if c["dish"] and not hidden0: return await self.say(f"I couldn't find **{' '.join(c['dish'])}** that fits your profile at any open restaurant near you. Would you like a different dish?")
             return await self.say("Nothing matches that right now (closed restaurants and your diet/allergen profile are always respected). Try a different dish or cuisine?")
         s.cons = {k: c.get(k) for k in ("max_price", "max_eta")}; s.excl = c["excl"]; s.asked_clarify = False; s.acks = {}
         low = text.lower()
@@ -368,7 +365,7 @@ class Offline:
         if r["status"] == "needs_high_value_confirmation":
             s.awaiting = "high_value"; return await self.say(fmt_cart(r["cart"]) + f"\n\n⚠️ This order is above ₹2,000 (total {money(r['cart']['total'])}). Do you really want an order this large? (yes/no)")
         if r["status"] == "over_budget":
-            s.awaiting = "over_budget"; return await self.say(fmt_cart(r["cart"]) + f"\n\n⚠️ Items come to {money(r['cart']['subtotal'])} (total {money(r['cart']['total'])}), above your budget/limit.{' This is also above ₹2,000, so I will ask you to confirm that separately.' if r['cart']['total'] > S.HIGH_VALUE else ''} Go over budget anyway? (yes/no — or ask me to swap for something cheaper)")
+            s.awaiting = "over_budget"; return await self.say(fmt_cart(r["cart"]) + f"\n\n⚠️ Items come to {money(r['cart']['subtotal'])}, above your budget/limit. Go over budget anyway? (yes/no — or ask me to swap for something cheaper)")
         return await self.say(f"I can't place this: {r.get('message')}")
 
     async def place(self):
@@ -445,7 +442,8 @@ class Offline:
 # ───────────────────────── LLM brain ─────────────────────────
 SYSTEM = """You are Genie, Twiggy's food-ordering assistant. Use the tools. Rules:
 - If asked to suggest or recommend, only list options. Add to cart only when the user asks to order or add.
-- Keep tool calls few; one good search is usually enough.
+- Keep tool calls few; one good search is usually enough. Do not put words like "dinner" or "lunch" in query or dish_query.
+- Never describe ingredients or taste beyond the tool data, and never promise a dish is free of an allergen: say to confirm with the restaurant.
 1. The user's diet/allergens are enforced by the tools; never try to bypass them. Honour constraints stated in the message (price, time, spice, allergens) when choosing dishes.
 2. Ask at most ONE short clarifying question, and only if the request is too vague to search. Otherwise act.
 3. After the cart is ready call preview_order, show the cart + total, and ask the user to confirm. Never call place_order until the user's latest message is an explicit yes to the shown preview. If preview_order says over budget / above ₹2000, ask the user again first.
@@ -471,7 +469,7 @@ def _post(cfg, body):
         except urllib.error.HTTPError as e:
             body = e.read().decode(errors="replace")
             after = float(e.headers.get("retry-after") or 5)
-            if e.code != 429 or attempt == 3 or after > 65:   # a long wait means the daily limit
+            if e.code != 429 or attempt == 3 or after > 20:   # a long wait means the daily limit
                 raise RuntimeError(f"LLM HTTP {e.code}: {body[:250]}") from None
             time.sleep(after + 1)
 
@@ -501,7 +499,10 @@ async def llm_turn(R, text, cfg):
 async def run_turn(uid, session_id, text, brain=None):
     """Async generator of UI events for one user message."""
     q = asyncio.Queue(); sess = get_session(uid, session_id); sess.turn += 1
-    async def emit(e): await q.put(e)
+    changed = []   # cart/order tools used this turn
+    async def emit(e):
+        if e.get("type") == "tool_call" and e.get("name") in ("add_to_cart", "clear_cart", "place_order"): changed.append(e["name"])
+        await q.put(e)
     cfg = llm_config() if brain != "offline" else None
     t0 = time.time()
     async def work():
@@ -510,7 +511,16 @@ async def run_turn(uid, session_id, text, brain=None):
             if cfg: await llm_turn(R, text, cfg)
             else: await Offline(R).turn(text)
         except Exception as e:  # never leak a stack trace to the chat
-            log.exception("genie turn failed"); await emit({"type": "text", "text": ("The AI model call failed. " + str(e)[:300]) if str(e).startswith("LLM HTTP") else "Sorry, something went wrong on my side. Please try again."}); await emit({"type": "error", "detail": repr(e)[:300]})
+            log.exception("genie turn failed"); msg = "Sorry, something went wrong on my side. Please try again."
+            if cfg:
+                sess.history.clear()   # a half-finished tool exchange would break the next request
+                if changed: msg = "The AI model stopped partway. Check your cart and orders before trying again."
+                else:       # nothing was changed, so the offline brain can safely answer instead
+                    try:
+                        await emit({"type": "text", "text": "The AI model is unavailable right now, so I'm answering in offline mode."})
+                        await Offline(R).turn(text); msg = None
+                    except Exception: log.exception("offline fallback failed")
+            if msg: await emit({"type": "text", "text": msg})
         await emit({"type": "done", "tool_calls": R.calls, "latency_ms": int((time.time() - t0) * 1000), "usage": dict(sess.usage), "brain": "llm" if cfg else "offline"})
         await q.put(None)
     task = asyncio.create_task(work())
